@@ -1,0 +1,1006 @@
+vector_index:
+  scope: "Samoa Restitution Research Vectors"
+  total_vectors: 100
+  index_total: 540
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "SAM-VEC-0201"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0202"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0203"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0204"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0205"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0206"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0207"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0208"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0209"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0210"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0211"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0212"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0213"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0214"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0215"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0216"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0217"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0218"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0219"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0220"
+    period: "1889"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Berlin Act establishes a tripartite protectorate over Samoa"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0221"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0222"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0223"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0224"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0225"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0226"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0227"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0228"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0229"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0230"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0231"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0232"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0233"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0234"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0235"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0236"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0237"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0238"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0239"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0240"
+    period: "1894"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "War"
+    event: "Mataafa Iosefo's forces win the civil war"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0241"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0242"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0243"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0244"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0245"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0246"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0247"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0248"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0249"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0250"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0251"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0252"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0253"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0254"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0255"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0256"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0257"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0258"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0259"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0260"
+    period: "1899"
+    offender: "US/GB/DE"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Tripartite Convention partitions Samoa; Germany takes the west, US the east"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0261"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0262"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0263"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0264"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0265"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0266"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0267"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0268"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0269"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0270"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0271"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0272"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0273"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0274"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0275"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0276"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0277"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0278"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0279"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0280"
+    period: "1900"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Deed of Cession of Tutuila signed April 17, 1900"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0281"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0282"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0283"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0284"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0285"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0286"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0287"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0288"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0289"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0290"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0291"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0292"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0293"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0294"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0295"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0296"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0297"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0298"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0299"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0300"
+    period: "1904"
+    offender: "US"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "Manua ceded to the United States"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE

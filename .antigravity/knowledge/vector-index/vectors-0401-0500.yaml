@@ -1,0 +1,1006 @@
+vector_index:
+  scope: "Samoa Restitution Research Vectors"
+  total_vectors: 100
+  index_total: 540
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "SAM-VEC-0401"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0402"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0403"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0404"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0405"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0406"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0407"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0408"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0409"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0410"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0411"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0412"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0413"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0414"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0415"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0416"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0417"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0418"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0419"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0420"
+    period: "1926"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau movement revives nonviolent resistance"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0421"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0422"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0423"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0424"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0425"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0426"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0427"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0428"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0429"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0430"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0431"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0432"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0433"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0434"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0435"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0436"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0437"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0438"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0439"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0440"
+    period: "1929"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Violence"
+    event: "Black Saturday: police kill 11, including Tupua Tamasese Lealofi III"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0441"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0442"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0443"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0444"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0445"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0446"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0447"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0448"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0449"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0450"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0451"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0452"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0453"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0454"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0455"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0456"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0457"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0458"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0459"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0460"
+    period: "1936"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Policy"
+    event: "New Zealand Labor government restores rights curtailed during the Mau era"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0461"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0462"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0463"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0464"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0465"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0466"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0467"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0468"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0469"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0470"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0471"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0472"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0473"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0474"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0475"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0476"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0477"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0478"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0479"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0480"
+    period: "1946"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "UN Trusteeship agreement with New Zealand"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0481"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0482"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0483"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0484"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0485"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0486"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0487"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0488"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0489"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0490"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0491"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0492"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0493"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0494"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0495"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0496"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0497"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0498"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0499"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0500"
+    period: "1954"
+    offender: "Samoa"
+    subject: "Samoa"
+    category: "Governance"
+    event: "Constitutional Convention begins self-government work"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE

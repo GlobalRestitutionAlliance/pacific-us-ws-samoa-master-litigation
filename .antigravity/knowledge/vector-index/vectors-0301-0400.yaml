@@ -1,0 +1,1006 @@
+vector_index:
+  scope: "Samoa Restitution Research Vectors"
+  total_vectors: 100
+  index_total: 540
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "SAM-VEC-0301"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0302"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0303"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0304"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0305"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0306"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0307"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0308"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0309"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0310"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0311"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0312"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0313"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0314"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0315"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0316"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0317"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0318"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0319"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0320"
+    period: "1905"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Resistance"
+    event: "Mau a Pule resistance led by Lauaki Namulauulu against German rule"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0321"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0322"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0323"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0324"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0325"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0326"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0327"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0328"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0329"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0330"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0331"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0332"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0333"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0334"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0335"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0336"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0337"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0338"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0339"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0340"
+    period: "1909"
+    offender: "DE"
+    subject: "Samoa"
+    category: "Exile"
+    event: "Lauaki and followers exiled to Saipan"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0341"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0342"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0343"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0344"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0345"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0346"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0347"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0348"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0349"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0350"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0351"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0352"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0353"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0354"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0355"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0356"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0357"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0358"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0359"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0360"
+    period: "1914"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Sovereignty"
+    event: "New Zealand occupies German Samoa"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0361"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0362"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0363"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0364"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0365"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0366"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0367"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0368"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0369"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0370"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0371"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0372"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0373"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0374"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0375"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0376"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0377"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0378"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0379"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0380"
+    period: "1918"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Health"
+    event: "Influenza epidemic kills roughly a fifth of the population under New Zealand administration"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0381"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "NARA federal records"
+    source_anchor: "https://www.archives.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0382"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.congress.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0383"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0384"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Samoa national archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0385"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "University of Hawaii collections"
+    source_anchor: "https://library.manoa.hawaii.edu"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0386"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Museum and cultural institution records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0387"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "UN and international records"
+    source_anchor: "https://treaties.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0388"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Court records and opinions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0389"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Colonial-era newspapers"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0390"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Missionary and church archives"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0391"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Land and title records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0392"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Mau movement records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0393"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Military and naval records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0394"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Census and statistics"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0395"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Treaty and diplomatic records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0396"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Plantation and corporate records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0397"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Police and incarceration records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0398"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Health and mortality records"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0399"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "SAM-VEC-0400"
+    period: "1920"
+    offender: "NZ"
+    subject: "Samoa"
+    category: "Governance"
+    event: "League of Nations mandate assigned to New Zealand"
+    evidence_family: "Photographs and maps"
+    source_anchor: "PENDING"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
