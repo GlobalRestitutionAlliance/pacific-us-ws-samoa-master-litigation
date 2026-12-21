@@ -1,6 +1,8 @@
 # Vector Index
 
-- 540 research vectors = 27 catalogued events x 20 evidence families.
+- 2000 research vectors = 100 catalogued events x 20 evidence families.
+- 27 Samoa-specific events and 73 regional-context
+  events, tagged by `scope`.
 - The count is computed, never hard-coded.
 - Every entry is `RESEARCH_QUEUE` / `PENDING_PRIMARY_SOURCE`: a research
   target, not evidence.
