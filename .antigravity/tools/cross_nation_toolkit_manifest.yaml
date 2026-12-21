@@ -8,7 +8,7 @@ jurisprudential_mandate: >
 
 target_future_repositories:
   - repository: pacific-us-ws-samoa-master-litigation
-    primary_jurisdiction: "ICJ Judgment Enforcement (Samoa v. United States, 1986), Bryan-Chamorro Treaty Expropriations, Contra Financing Disgorgement."
+    primary_jurisdiction: "ICJ Judgment Enforcement (Nicaragua v. United States, 1986), Bryan-Chamorro Treaty Expropriations, Contra Financing Disgorgement."
     applicable_tools:
       - "free-law-recap-harvester (tracking federal court enforcement of ICJ Article 94 claims)"
       - "docassemble-action-engine (bilingual Spanish/English PCA and ICJ exequatur assembly)"

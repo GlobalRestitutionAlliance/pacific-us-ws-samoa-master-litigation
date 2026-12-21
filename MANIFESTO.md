@@ -1,7 +1,7 @@
 # Restitution Manifesto: The Republic of Samoa (1854–2026)
 
 > *"The Court decides that the United States of America is under an obligation to make reparation to the Republic of Samoa for all injury caused to Samoa by the breaches of obligations under customary international law committed by the United States."*  
-> — **International Court of Justice**, *Samoa v. United States of America*, Judgment of 27 June 1986, Operative Paragraph 292(13).
+> — **International Court of Justice**, *Nicaragua v. United States of America*, Judgment of 27 June 1986, Operative Paragraph 292(13).
 
 ---
 

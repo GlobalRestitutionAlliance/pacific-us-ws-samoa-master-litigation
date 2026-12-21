@@ -29,7 +29,7 @@ Plaintiff, the Republic of Samoa, by and through designated legal counsel, bring
 ### I. NATURE OF THE ACTION
 
 1. This is a civil action seeking:
-   a. Domestication, confirmation, and post-judgment enforcement of the final, non-appealable Judgment on the Merits rendered on 27 June 1986 by the **International Court of Justice (ICJ)** in *Military and Paramilitary Activities in and against Samoa (Samoa v. United States of America)*, I.C.J. Reports 1986, p. 14;
+   a. Domestication, confirmation, and post-judgment enforcement of the final, non-appealable Judgment on the Merits rendered on 27 June 1986 by the **International Court of Justice (ICJ)** in *Military and Paramilitary Activities in and against Samoa (Nicaragua v. United States of America)*, I.C.J. Reports 1986, p. 14;
    b. Commercial asset garnishment and execution pursuant to the Foreign Sovereign Immunities Act, 28 U.S.C. §§ 1605(a)(3) and 1610(a)(6), arising from Defendants' bad-faith sovereign default under Article 94(2) of the Charter of the United Nations;
    c. Liquidated and compensatory damages for unadjudicated historical maritime spoliations, unlawful military occupations, and customs house receiverships spanning 172 continuous years (1854–2026); and
    d. The immediate establishment of a court-supervised **Qualified Settlement Fund (QSF) Trust** pursuant to 26 U.S.C. § 468B to receive, preserve, and distribute restitution proceeds for the direct benefit of the injured Samoan citizenry and national infrastructure.
@@ -52,7 +52,7 @@ Plaintiff, the Republic of Samoa, by and through designated legal counsel, bring
 
 ### III. PARTIES
 
-5. **Plaintiff Republic of Samoa** is a fully recognized sovereign nation-state, a founding member of the United Nations, and the prevailing party in *Military and Paramilitary Activities in and against Samoa (Samoa v. United States of America)* (I.C.J. Reports 1986, p. 14).
+5. **Plaintiff Republic of Samoa** is a fully recognized sovereign nation-state, a founding member of the United Nations, and the prevailing party in *Military and Paramilitary Activities in and against Samoa (Nicaragua v. United States of America)* (I.C.J. Reports 1986, p. 14).
 6. **Defendant United States of America** is a sovereign nation-state, a permanent member of the United Nations Security Council, and subject to the compulsory judicial jurisdiction of international law for violations of customary public international law.
 7. **Defendants Department of Defense (DoD), Central Intelligence Agency (CIA), Department of State, and Department of the Treasury** are executive departments and agencies of the United States that directly authorized, financed, directed, and executed the unlawful armed attacks, harbor mining operations, and financial blockades against Plaintiff.
 

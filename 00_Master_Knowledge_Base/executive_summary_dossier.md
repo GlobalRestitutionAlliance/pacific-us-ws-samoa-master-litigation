@@ -12,7 +12,7 @@
 
 The United States – Samoa Master Restitution Litigation Framework rests upon a jurisprudential foundation that is uniquely definitive in modern public international law: a **final, non-appealable Judgment on the Merits rendered by the International Court of Justice on 27 June 1986**.
 
-In *Military and Paramilitary Activities in and against Samoa (Samoa v. United States of America)*, the ICJ held:
+In *Military and Paramilitary Activities in and against Samoa (Nicaragua v. United States of America)*, the ICJ held:
 1. **Compulsory Jurisdiction Confirmed:** The United States had accepted compulsory jurisdiction under Article 36(2) of the ICJ Statute and could not unilaterally modify its declaration on 6 April 1984 with immediate effect to evade adjudication.
 2. **Breaches of Customary International Law:** The United States directly violated international obligations by:
    - Laying naval mines in Samoan internal and territorial waters (Corinto, Puerto Sandino);

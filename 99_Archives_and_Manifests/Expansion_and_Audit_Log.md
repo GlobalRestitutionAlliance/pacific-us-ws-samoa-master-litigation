@@ -20,7 +20,7 @@
 ## Campaign 01: Foundational Framework & 172-Year Continuum Launch
 - **Date:** 2026-11-01
 - **Campaign Milestone:** Campaign 01 Inception (v1.0.0)
-- **Primary Focus:** Domestic and International Judgment Enforcement (ICJ 1986 *Samoa v. United States*), Bryan-Chamorro Treaty Nullity (CACJ 1916/1917), and 172-Year Historical Intervention Restitution (1854–2026).
+- **Primary Focus:** Domestic and International Judgment Enforcement (ICJ 1986 *Nicaragua v. United States*), Bryan-Chamorro Treaty Nullity (CACJ 1916/1917), and 172-Year Historical Intervention Restitution (1854–2026).
 - **Instruments Added:** `WS-001` through `WS-025` (25 Certified Restitution Instruments).
 - **Audited Restitution Pool Added:** **$250,000,000,000.00 USD ($250.00 Billion)**.
 - **Agents Deployed:**

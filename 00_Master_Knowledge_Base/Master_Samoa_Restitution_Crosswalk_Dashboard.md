@@ -14,7 +14,7 @@
 | :--- | :--- | :--- |
 | **Total Certified Claims (Campaign 01)** | **25 Actionable Instruments (WS-001 – WS-025)** | Full Judicial Spectrum (1854–2026) |
 | **Total Campaign Restitution Pool** | **$250.00 Billion** | Designated for Qualified Settlement Fund (QSF) Trust |
-| **Foundational Merits Adjudication** | **ICJ Reports 1986, p. 14** | *Samoa v. United States of America* |
+| **Foundational Merits Adjudication** | **ICJ Reports 1986, p. 14** | *Nicaragua v. United States of America* |
 | **Enforcement Vector** | **UN Charter Art. 94(2) & 28 U.S.C. § 1610** | Sovereign Commercial Immunity Forfeiture |
 | **Pre-1980 Historical Arc** | **CACJ 1916/1917 & Greytown 1854** | Bryan-Chamorro Nullity & Filibuster Usurpation |
 
@@ -55,7 +55,7 @@
 ## 3. Doctrinal Pillars & Evidentiary Integration
 
 ### Pillar I: Direct Enforcement of Final Judgment (*Res Judicata*)
-- **International Court of Justice (ICJ):** *Military and Paramilitary Activities in and against Samoa (Samoa v. United States of America)*, Merits, Judgment, I.C.J. Reports 1986, p. 14.
+- **International Court of Justice (ICJ):** *Military and Paramilitary Activities in and against Samoa (Nicaragua v. United States of America)*, Merits, Judgment, I.C.J. Reports 1986, p. 14.
 - **Legal Weight:** Binding under UN Charter Art. 94(1). The United States participated fully in the jurisdictional phase, was adjudged subject to compulsory jurisdiction, and suffered a final, non-appealable judgment on the merits.
 - **Substantive Reparation Mandate:** The ICJ ruled that the United States is under an active legal obligation to make full reparation to the Republic of Samoa for all injuries caused by breaches of customary international law.
 
